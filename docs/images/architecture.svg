@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+<title id="title">智能实验室预约系统架构</title><desc id="desc">浏览器通过 Vue 前端访问 FastAPI，服务层连接关系数据库和 LangGraph 智能体，知识库使用 Chroma。</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f5f9ff"/><stop offset="1" stop-color="#e9f2fd"/></linearGradient><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6685a9"/></marker></defs>
+<rect width="1100" height="560" rx="20" fill="url(#bg)"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="38" y="49" font-size="25" font-weight="700" fill="#17365d">系统架构</text><text x="38" y="76" font-size="13" fill="#526b89">前后端分离 · 业务服务与智能体协同</text>
+<g fill="none" stroke="#6685a9" stroke-width="2" marker-end="url(#a)"><path d="M174 272H215"/><path d="M395 272H438"/><path d="M630 245H674V158H711"/><path d="M630 272H711"/><path d="M630 300H674V394H711"/><path d="M894 158H929"/><path d="M894 272H929"/><path d="M894 394H929"/></g>
+<g stroke-width="1.5">
+<rect x="32" y="231" width="142" height="82" rx="12" fill="#fff" stroke="#b8cce4"/>
+<rect x="215" y="218" width="180" height="108" rx="12" fill="#e3f1ff" stroke="#75a9e8"/>
+<rect x="438" y="208" width="192" height="128" rx="12" fill="#dceaff" stroke="#6897d6"/>
+<rect x="711" y="117" width="183" height="82" rx="12" fill="#fff" stroke="#a8c3df"/>
+<rect x="711" y="231" width="183" height="82" rx="12" fill="#e6e2ff" stroke="#a899e3"/>
+<rect x="711" y="353" width="183" height="82" rx="12" fill="#e0f5ef" stroke="#79bca9"/>
+<rect x="929" y="117" width="137" height="82" rx="12" fill="#fff" stroke="#a8c3df"/>
+<rect x="929" y="231" width="137" height="82" rx="12" fill="#fff" stroke="#a899e3"/>
+<rect x="929" y="353" width="137" height="82" rx="12" fill="#fff" stroke="#79bca9"/>
+</g>
+<g fill="#193858" text-anchor="middle" font-size="17" font-weight="700">
+<text x="103" y="266">用户浏览器</text><text x="305" y="252">Vue 3</text><text x="534" y="246">FastAPI</text>
+<text x="802" y="149">业务服务</text><text x="802" y="263">LangGraph</text><text x="802" y="385">知识检索</text>
+<text x="997" y="149">MySQL</text><text x="997" y="263">大模型</text><text x="997" y="385">Chroma</text>
+</g>
+<g fill="#4a6381" text-anchor="middle" font-size="13">
+<text x="103" y="288">学生 / 管理员</text><text x="305" y="276">Element Plus</text><text x="305" y="298">Pinia / Router</text>
+<text x="534" y="273">API / JWT 认证</text><text x="534" y="295">SQLAlchemy</text>
+<text x="802" y="173">实验室 · 设备 · 预约</text><text x="802" y="287">工具调用 / SSE</text><text x="802" y="409">文本向量化 / 相似度</text>
+<text x="997" y="173">关系数据</text><text x="997" y="287">模型服务接口</text><text x="997" y="409">向量集合</text>
+<text x="197" y="256" font-size="11">访问</text><text x="417" y="256" font-size="11">HTTP</text>
+</g>
+<path d="M534 336V477H802V435" fill="none" stroke="#6685a9" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"/>
+<text x="660" y="470" text-anchor="middle" font-size="12" fill="#526b89">知识库预热 / 检索</text>
+<text x="38" y="526" font-size="13" fill="#526b89">业务数据持久化于关系数据库，Markdown 文档由嵌入模型转换为向量。</text>
+</g></svg>
